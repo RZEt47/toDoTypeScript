@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "outDir": "./public",
+        "target": "ES5",
+        "lib": ["DOM", "ES2015", "ES2016", "ES2017"],
+        "strict": true,
+        "skipLibCheck": true
+    },
+    "exclude": ["node_modules"],
+    "include": ["src"]
+}
